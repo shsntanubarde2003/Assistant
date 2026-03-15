@@ -1,0 +1,157 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #000000;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  color: #ccc;
+}
+
+.container {
+  display: flex;
+  gap: 10px;
+  padding: 40px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Interaction Form Card */
+.form-card {
+  background: rgba(145, 144, 144, 0.495);
+  padding: 30px;
+  border-radius: 10px;
+  width: 600px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-card h2 {
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+/* Input Fields */
+
+.form-card input,
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #636363;
+  font-size: 14px;
+  background-color: #bebebe;
+  box-shadow: 1px 4px 4px gray;
+}
+
+/* Textare */
+
+.form-card textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+/* Button Style */
+
+.form-card button {
+  background: #000000a9;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 100%;
+  transition: 0.2s;
+}
+
+.form-card button:hover {
+  background: #000000;
+}
+
+.display {
+  display: flex;
+  gap: 5px;
+}
+
+/* AI Chat Card */
+
+.chat-card {
+  background: rgb(145, 144, 144, 0.495);
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+}
+
+.chat-card h3 {
+  margin-bottom: 15px;
+  text-align: center;
+  background-color: #636363c7;
+  padding: 10px;
+  color: white;
+  border-radius: 10px;
+}
+
+.box {
+  width: 367px;
+  overflow: scroll;
+}
+
+.user-msg {
+  text-align: right;
+  margin: 5px 0;
+  color: #ffffff;
+}
+
+.ai-msg {
+  text-align: left;
+  margin: 5px 0;
+  color: #ffffff;
+}
+
+.ai-box {
+  width: 350px;
+  background: #4a4a4a;
+  padding: 20px;
+  border-radius: 15px;
+  color: white;
+}
+
+.chat-area {
+  height: 250px;
+  background: #5a5a5a;
+  overflow-y: auto;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.message {
+  background: #777;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+.input-area input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+}
+
+.input-area button {
+  width: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
